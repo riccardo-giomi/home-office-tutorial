@@ -1,0 +1,92 @@
+---
+it:
+  activerecord:
+    attributes:
+      planner/event:
+        day: Giorno
+        end_time: Ora di fine
+        notes: Note
+        start_time: Ora di inizio
+        title: Titolo
+        tracks_done: Mostra una casella "fatto"
+    errors:
+      models:
+        planner/event:
+          attributes:
+            day:
+              not_start_day: deve essere il giorno in cui inizia l'evento
+            end_time:
+              after_start: deve essere dopo l'ora di inizio
+              same_day: deve essere nello stesso giorno dell'inizio
+  planner:
+    agendas:
+      show:
+        empty:
+          day: Nessun evento oggi.
+          month: Nessun evento questo mese.
+          week: Nessun evento questa settimana.
+        in_calendar: Mostra nel calendario
+        nav: Navigazione dell'agenda
+        new: Nuovo evento
+        title: Agenda
+        title_with_period: 'Agenda: %{period}'
+    calendars:
+      show:
+        done_label: 'Fatto: %{title}'
+        in_agenda: Mostra in Agenda
+        nav: Navigazione del calendario
+        new: Nuovo evento
+        title: Calendario
+        title_with_period: 'Calendario: %{period}'
+    completions:
+      update:
+        done: 'Segnato come fatto: %{title}'
+        not_done: 'Segnato come non fatto: %{title}'
+    events:
+      back:
+        agenda: Torna all'agenda
+        calendar: Torna al calendario
+        event: Torna all'evento
+      create:
+        created: Evento creato.
+      destroy:
+        deleted: Evento eliminato.
+      edit:
+        delete: Elimina evento
+        delete_confirm: Elimina evento
+        delete_title: Eliminare questo evento?
+        delete_warning: "«%{title}» verrà eliminato definitivamente."
+        title: 'Modifica evento: %{title}'
+      form:
+        submit: Salva evento
+        times_hint: Lascia vuote entrambe le ore per un evento di tutto il giorno.
+      new:
+        title: Nuovo evento
+      show:
+        done: Fatto
+        done_at_html: Fatto il %{time}
+        edit: Modifica evento
+        notes: Note
+        title: 'Evento: %{title}'
+        when: Quando
+      update:
+        updated: Evento aggiornato.
+    nav:
+      agenda: Agenda
+      calendar: Calendario
+      groups:
+        planner: Planner
+    periods:
+      next:
+        day: Giorno successivo
+        month: Mese successivo
+        week: Settimana successiva
+      previous:
+        day: Giorno precedente
+        month: Mese precedente
+        week: Settimana precedente
+      views:
+        day: Giorno
+        month: Mese
+        week: Settimana
+      week_of: Settimana del %{date}

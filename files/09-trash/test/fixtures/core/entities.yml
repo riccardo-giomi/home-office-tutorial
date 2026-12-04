@@ -1,0 +1,93 @@
+# One entity per record fixture, with the same label: the same label gives the same id
+dentist:
+  user: admin
+  record_type: Planner::Item
+
+holiday:
+  user: admin
+  record_type: Planner::Item
+
+rent_paid:
+  user: admin
+  record_type: Planner::Item
+
+rent_open:
+  user: admin
+  record_type: Planner::Item
+
+other_users_event:
+  user: other_admin
+  record_type: Planner::Item
+
+pay_rent_task:
+  user: admin
+  record_type: Planner::Item
+
+buy_stamps_task:
+  user: admin
+  record_type: Planner::Item
+
+done_task:
+  user: admin
+  record_type: Planner::Item
+
+abandoned_task:
+  user: admin
+  record_type: Planner::Item
+
+cancelled_event:
+  user: admin
+  record_type: Planner::Item
+
+other_users_task:
+  user: other_admin
+  record_type: Planner::Item
+
+passport_task:
+  user: admin
+  record_type: Planner::Item
+
+water_plants_todo:
+  user: admin
+  record_type: Planner::Item
+
+call_mom_todo:
+  user: admin
+  record_type: Planner::Item
+
+read_book_todo:
+  user: admin
+  record_type: Planner::Item
+
+renew_license_todo:
+  user: admin
+  record_type: Planner::Item
+
+other_users_todo:
+  user: other_admin
+  record_type: Planner::Item
+
+trashed_event:
+  user: admin
+  record_type: Planner::Item
+  deleted_at: <%= 2.days.ago.to_fs(:db) %>
+
+expired_event:
+  user: admin
+  record_type: Planner::Item
+  deleted_at: <%= 40.days.ago.to_fs(:db) %>
+
+trashed_task:
+  user: admin
+  record_type: Planner::Item
+  deleted_at: <%= 1.day.ago.to_fs(:db) %>
+
+trashed_todo:
+  user: admin
+  record_type: Planner::Item
+  deleted_at: <%= 3.days.ago.to_fs(:db) %>
+
+other_users_trashed_event:
+  user: other_admin
+  record_type: Planner::Item
+  deleted_at: <%= 1.day.ago.to_fs(:db) %>

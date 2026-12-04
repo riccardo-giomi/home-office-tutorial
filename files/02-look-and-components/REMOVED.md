@@ -1,0 +1,1 @@
+- `app/javascript/controllers/hello_controller.js`

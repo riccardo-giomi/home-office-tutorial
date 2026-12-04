@@ -1,0 +1,207 @@
+---
+it:
+  activerecord:
+    attributes:
+      user:
+        date_format: Formato della data
+        day_end_hour: Ultima ora visibile
+        day_start_hour: Prima ora visibile
+        email_address: Indirizzo email
+        first_weekday: Primo giorno della settimana
+        locale: Lingua
+        password: Password
+        password_confirmation: Conferma della password
+        role: Ruolo
+        theme: Tema
+        time_format: Formato dell'ora
+        time_zone: Fuso orario
+    errors:
+      models:
+        user:
+          attributes:
+            base:
+              already_deactivated: Questo utente è già disattivato.
+              last_admin_deactivation: L'unico amministratore attivo non può essere disattivato.
+            day_end_hour:
+              before_start: non può essere prima della prima ora visibile
+            role:
+              last_admin: 'non può essere cambiato: è l''ultimo amministratore'
+  admin:
+    deactivations:
+      create:
+        deactivated: "%{email} disattivato."
+        self: Non puoi disattivare te stesso.
+      destroy:
+        not_deactivated: Questo utente non è disattivato.
+        reactivated: "%{email} riattivato."
+    forbidden: Non hai accesso a questa pagina.
+    themes:
+      show:
+        intro: Tutti i componenti nel tema attuale. L'interruttore nell'intestazione cambia l'intera pagina; qui nulla viene salvato o inviato.
+        sample_body: 'Testo normale: nel mezzo del cammin di nostra vita.'
+        sample_muted: 'Testo attenuato: informazioni di supporto.'
+        sample_numbers: 'Numeri tabulari:'
+        sample_page: 'Titolo 2xl: intestazione della pagina'
+        sample_section: 'Titolo xl: titolo di sezione'
+        sample_title: 'Titolo 3xl: titolo della pagina'
+        title: Tema
+        typography: Tipografia
+    users:
+      back: Torna agli utenti
+      create:
+        created: Utente creato.
+      destroy:
+        deleted: "%{email} eliminato definitivamente."
+        not_removable: Disattiva questo utente prima di eliminarlo.
+      edit:
+        title: Modifica utente
+      form:
+        password_hint: Lascia vuoto per mantenere la password attuale. Almeno %{count} caratteri.
+        password_hint_new: Almeno %{count} caratteri.
+        submit: Salva
+      index:
+        actions: Azioni
+        caption: Utenti e relativi ruoli
+        deactivate: Disattiva
+        deactivated: Disattivato
+        delete: Elimina
+        delete_confirm: Elimina utente
+        delete_title: Eliminare definitivamente questo utente?
+        delete_warning: "%{email} e tutti i suoi dati saranno eliminati definitivamente. Non si può annullare."
+        edit: Modifica
+        new: Nuovo utente
+        reactivate: Riattiva
+        title: Utenti
+      new:
+        title: Nuovo utente
+      update:
+        updated: Utente aggiornato.
+  core:
+    app_name: Home Office
+    nav:
+      groups:
+        admin: Amministrazione
+      home: Home
+      preferences: Preferenze
+      sign_out: Esci
+      theme: Tema
+      trash: Cestino
+      trash_badge:
+        one: "%{count} elemento nel cestino"
+        other: "%{count} elementi nel cestino"
+      users: Utenti
+    preferences:
+      defaults:
+        date_format: dmy
+        first_weekday: 1
+        time_format: 24h
+    setup:
+      admin:
+        created: Creato l'amministratore %{email}.
+        email_prompt: 'Indirizzo email dell''amministratore: '
+        no_password: Nessuna password indicata. Imposta HOME_OFFICE_ADMIN_PASSWORD oppure esegui il comando in un terminale.
+        password_confirm_prompt: 'Digita di nuovo la password: '
+        password_mismatch: Le due password sono diverse. Non è stato creato nulla.
+        password_prompt: 'Password (almeno 12 caratteri, nascosta): '
+        skipped: Esiste già un amministratore. Nulla è cambiato.
+        title: Amministratore
+      running: 'In corso: %{title}'
+    ui:
+      back_to_top:
+        label: Torna su
+      entry:
+        all_day: Tutto il giorno
+        done: Fatto
+      error_summary:
+        title:
+          one: 1 errore ha impedito il salvataggio
+          other: "%{count} errori hanno impedito il salvataggio"
+      header:
+        menu: Menu
+      modal:
+        close: Chiudi
+      month_grid:
+        events:
+          one: 1 evento
+          other: "%{count} eventi"
+        more:
+          one: "+%{count} altro"
+          other: "+%{count} altri"
+      noscript:
+        body: Home Office ha bisogno di JavaScript. Attivalo nelle impostazioni del browser e ricarica la pagina.
+        title: JavaScript è necessario
+      period_nav:
+        today: Oggi
+      sidebar:
+        close: Chiudi
+        label: Principale
+      skip_link: Vai al contenuto principale
+      theme_switch:
+        label: Tema scuro
+      time_grid:
+        empty: Nessun evento.
+        more:
+          one: "+1 altro"
+          other: "+%{count} altri"
+        outside:
+          after:
+            one: 1 voce dopo le %{time}
+            other: "%{count} voci dopo le %{time}"
+          before:
+            one: 1 voce prima delle %{time}
+            other: "%{count} voci prima delle %{time}"
+          between:
+            one: 1 voce tra le %{from} e le %{to}
+            other: "%{count} voci tra le %{from} e le %{to}"
+  home:
+    show:
+      signed_in_as: Accesso eseguito come %{email}.
+      title: Home Office
+  preferences:
+    automatic: Automatico
+    back: Torna alla home
+    date_formats:
+      dmy: Giorno/mese/anno (31/12/2026)
+      mdy: Mese/giorno/anno (12/31/2026)
+      ymd: Anno-mese-giorno (2026-12-31)
+    edit:
+      date_format_hint: I campi data dentro i moduli usano il formato del tuo browser. La data nel tuo formato è scritta sopra ogni campo.
+      day_hours_hint: Le griglie mostrano la giornata dall'inizio della prima ora alla fine dell'ultima. Ogni ora è indicata da quando inizia.
+      example: 'Esempio, adesso:'
+      groups:
+        day_hours: Ore della giornata
+        localization: Localizzazione
+        theme: Tema
+      intro: Lascia un'impostazione su Automatico per seguire il browser e la lingua.
+      submit: Salva le preferenze
+      title: Preferenze
+      week_starts: 'Primo giorno della settimana: %{day}.'
+    locales:
+      en: English
+      it: Italiano
+    themes:
+      dark: Scuro
+      light: Chiaro
+    time_formats:
+      12h: Orologio a 12 ore (1:30 PM)
+      24h: Orologio a 24 ore (13:30)
+    update:
+      updated: Preferenze salvate.
+  sessions:
+    invalid: Prova un altro indirizzo email o un'altra password.
+    new:
+      email_address: Indirizzo email
+      password: Password
+      submit: Accedi
+      title: Accedi
+    rate_limited: Troppi tentativi. Riprova più tardi.
+  trashes:
+    show:
+      caption: 'Nel cestino:'
+      intro: Quello che hai eliminato resta qui per 30 giorni. Apri un'area per ripristinare o svuotare.
+      list: Cestino per modulo
+      title: Cestino
+  users:
+    roles:
+      admin: Amministratore
+      user: Utente

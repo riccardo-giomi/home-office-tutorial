@@ -1,0 +1,98 @@
+---
+it:
+  activerecord:
+    attributes:
+      user:
+        email_address: Indirizzo email
+        password: Password
+        password_confirmation: Conferma della password
+        role: Ruolo
+    errors:
+      models:
+        user:
+          attributes:
+            role:
+              last_admin: 'non può essere cambiato: è l''ultimo amministratore'
+  admin:
+    forbidden: Non hai accesso a questa pagina.
+    themes:
+      show:
+        intro: Tutti i componenti nel tema attuale. L'interruttore nell'intestazione cambia l'intera pagina; qui nulla viene salvato o inviato.
+        sample_body: 'Testo normale: nel mezzo del cammin di nostra vita.'
+        sample_muted: 'Testo attenuato: informazioni di supporto.'
+        sample_numbers: 'Numeri tabulari:'
+        sample_page: 'Titolo 2xl: intestazione della pagina'
+        sample_section: 'Titolo xl: titolo di sezione'
+        sample_title: 'Titolo 3xl: titolo della pagina'
+        title: Tema
+        typography: Tipografia
+    users:
+      back: Torna agli utenti
+      create:
+        created: Utente creato.
+      edit:
+        title: Modifica utente
+      form:
+        password_hint: Lascia vuoto per mantenere la password attuale. Almeno %{count} caratteri.
+        password_hint_new: Almeno %{count} caratteri.
+        submit: Salva
+      index:
+        actions: Azioni
+        caption: Utenti e relativi ruoli
+        edit: Modifica
+        new: Nuovo utente
+        title: Utenti
+      new:
+        title: Nuovo utente
+      update:
+        updated: Utente aggiornato.
+  core:
+    app_name: Home Office
+    setup:
+      admin:
+        created: Creato l'amministratore %{email}.
+        email_prompt: 'Indirizzo email dell''amministratore: '
+        no_password: Nessuna password indicata. Imposta HOME_OFFICE_ADMIN_PASSWORD oppure esegui il comando in un terminale.
+        password_confirm_prompt: 'Digita di nuovo la password: '
+        password_mismatch: Le due password sono diverse. Non è stato creato nulla.
+        password_prompt: 'Password (almeno 12 caratteri, nascosta): '
+        skipped: Esiste già un amministratore. Nulla è cambiato.
+        title: Amministratore
+      running: 'In corso: %{title}'
+    ui:
+      error_summary:
+        title:
+          one: 1 errore ha impedito il salvataggio
+          other: "%{count} errori hanno impedito il salvataggio"
+      header:
+        menu: Menu
+      modal:
+        close: Chiudi
+      noscript:
+        body: Home Office ha bisogno di JavaScript. Attivalo nelle impostazioni del browser e ricarica la pagina.
+        title: JavaScript è necessario
+      sidebar:
+        close: Chiudi
+        label: Principale
+      skip_link: Vai al contenuto principale
+      theme_switch:
+        label: Tema scuro
+  home:
+    show:
+      sign_out: Esci
+      signed_in_as: Accesso eseguito come %{email}.
+      theme: Tema
+      title: Home Office
+      users: Utenti
+  sessions:
+    invalid: Prova un altro indirizzo email o un'altra password.
+    new:
+      email_address: Indirizzo email
+      password: Password
+      submit: Accedi
+      title: Accedi
+    rate_limited: Troppi tentativi. Riprova più tardi.
+  users:
+    roles:
+      admin: Amministratore
+      user: Utente

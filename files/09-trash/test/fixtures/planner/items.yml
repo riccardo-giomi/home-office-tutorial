@@ -1,0 +1,178 @@
+dentist:
+  user: admin
+  type: Planner::Event
+  title: Dentist
+  day: 2026-10-07
+  starts_at: 2026-10-07 07:30:00
+  ends_at: 2026-10-07 08:00:00
+  time_zone: Europe/Rome
+  position: 1
+
+holiday:
+  user: admin
+  type: Planner::Event
+  title: Bank holiday
+  day: 2026-10-08
+  position: 2
+
+rent_paid:
+  user: admin
+  type: Planner::Event
+  title: Rent October
+  day: 2026-10-01
+  tracks_done: true
+  done_at: 2026-10-01 09:00:00
+  position: 3
+
+rent_open:
+  user: admin
+  type: Planner::Event
+  title: Rent November
+  day: 2026-11-01
+  tracks_done: true
+  position: 4
+
+other_users_event:
+  user: other_admin
+  type: Planner::Event
+  title: Someone else's secret
+  day: 2026-10-07
+  position: 1
+
+pay_rent_task:
+  user: admin
+  type: Planner::Task
+  title: Pay the rent
+  day: 2026-10-07
+  starts_at: 2026-10-07 08:00:00
+  ends_at: 2026-10-07 08:30:00
+  time_zone: Europe/Rome
+  tracks_done: true
+  position: 1
+
+buy_stamps_task:
+  user: admin
+  type: Planner::Task
+  title: Buy stamps
+  day: 2026-10-08
+  tracks_done: true
+  position: 2
+
+done_task:
+  user: admin
+  type: Planner::Task
+  title: Call the bank
+  day: 2026-10-06
+  tracks_done: true
+  done_at: 2026-10-06 10:00:00
+  position: 3
+
+abandoned_task:
+  user: admin
+  type: Planner::Task
+  title: Sort the attic
+  day: 2026-10-03
+  state: abandoned
+  tracks_done: true
+  position: 4
+
+cancelled_event:
+  user: admin
+  type: Planner::Event
+  title: Cancelled workshop
+  day: 2026-10-08
+  state: cancelled
+  position: 5
+
+other_users_task:
+  user: other_admin
+  type: Planner::Task
+  title: Someone else's chore
+  day: 2026-10-07
+  tracks_done: true
+  position: 1
+
+passport_task:
+  user: admin
+  type: Planner::Task
+  title: Renew the passport
+  day: 2026-10-05
+  tracks_done: true
+  position: 5
+
+water_plants_todo:
+  user: admin
+  type: Planner::Todo
+  title: Water the plants
+  tracks_done: true
+  position: 1
+
+call_mom_todo:
+  user: admin
+  type: Planner::Todo
+  title: Call mom
+  tracks_done: true
+  priority: 2
+  position: 2
+
+read_book_todo:
+  user: admin
+  type: Planner::Todo
+  title: Finish the book
+  tracks_done: true
+  done_at: 2026-10-06 20:00:00
+  position: 3
+
+renew_license_todo:
+  user: admin
+  type: Planner::Todo
+  title: Renew the license
+  tracks_done: true
+  priority: 0
+  position: 4
+
+other_users_todo:
+  user: other_admin
+  type: Planner::Todo
+  title: Someone else's todo
+  tracks_done: true
+  position: 1
+
+trashed_event:
+  user: admin
+  type: Planner::Event
+  title: Thrown away event
+  day: 2026-10-07
+  starts_at: 2026-10-07 13:00:00
+  ends_at: 2026-10-07 13:30:00
+  time_zone: Europe/Rome
+  position: 6
+
+expired_event:
+  user: admin
+  type: Planner::Event
+  title: Long gone event
+  day: 2026-09-01
+  position: 7
+
+trashed_task:
+  user: admin
+  type: Planner::Task
+  title: Thrown away task
+  day: 2026-09-30
+  tracks_done: true
+  position: 6
+
+trashed_todo:
+  user: admin
+  type: Planner::Todo
+  title: Thrown away todo
+  tracks_done: true
+  position: 5
+
+other_users_trashed_event:
+  user: other_admin
+  type: Planner::Event
+  title: Someone else's trashed event
+  day: 2026-10-07
+  position: 2

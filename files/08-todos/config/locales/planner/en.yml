@@ -1,0 +1,178 @@
+---
+en:
+  activerecord:
+    attributes:
+      planner/event:
+        tracks_done: Show a done checkbox
+      planner/item:
+        day: Day
+        end_time: End time
+        notes: Notes
+        priority: Priority
+        start_time: Start time
+        title: Title
+    errors:
+      models:
+        planner/item:
+          attributes:
+            day:
+              not_start_day: must be the day it starts
+            end_time:
+              after_start: must be after the start time
+              same_day: must be on the same day as the start
+  planner:
+    agendas:
+      show:
+        empty:
+          day: No events this day.
+          month: No events this month.
+          week: No events this week.
+        in_calendar: Show in calendar
+        nav: Agenda navigation
+        new: New event
+        title: Agenda
+        title_with_period: 'Agenda: %{period}'
+    calendars:
+      show:
+        done_label: 'Done: %{title}'
+        in_agenda: Show in Agenda
+        nav: Calendar navigation
+        new: New event
+        title: Calendar
+        title_with_period: 'Calendar: %{period}'
+    completions:
+      update:
+        done: 'Marked done: %{title}'
+        not_done: 'Marked not done: %{title}'
+        refused: That item cannot be ticked.
+    items:
+      back:
+        agenda: Back to agenda
+        calendar: Back to calendar
+        schedule: Back to schedule
+        todos: Back to todos
+      priorities:
+        high: High
+        low: Low
+        normal: Normal
+        urgent: Urgent
+      priority_names:
+        high: High priority
+        low: Low priority
+        normal: Normal priority
+        urgent: Urgent priority
+      show:
+        done: Done
+        done_at_html: Done on %{time}
+        notes: Notes
+        priority: Priority
+        state: State
+        when: When
+    kinds:
+      event:
+        abandon: Abandon event
+        abandoned: Event abandoned.
+        back_to_item: Back to event
+        cancel: Cancel event
+        cancelled: Event cancelled.
+        created: Event created.
+        delete: Delete event
+        delete_confirm: Delete event
+        delete_title: Delete this event?
+        delete_warning: "“%{title}” will be deleted for good."
+        deleted: Event deleted.
+        edit: Edit event
+        edit_title: 'Edit event: %{title}'
+        new_title: New event
+        reopen: Reopen event
+        reopened: Event reopened.
+        show_title: 'Event: %{title}'
+        state_abandoned: Abandoned
+        state_cancelled: Cancelled
+        submit: Save event
+        times_hint: Leave both times empty for an all-day event.
+        updated: Event updated.
+      task:
+        abandon: Abandon task
+        abandoned: Task abandoned.
+        back_to_item: Back to task
+        created: Task created.
+        delete: Delete task
+        delete_confirm: Delete task
+        delete_title: Delete this task?
+        delete_warning: "“%{title}” will be deleted for good."
+        deleted: Task deleted.
+        edit: Edit task
+        edit_title: 'Edit task: %{title}'
+        new_title: New task
+        reopen: Reopen task
+        reopened: Task reopened.
+        show_title: 'Task: %{title}'
+        state_abandoned: Abandoned
+        state_cancelled: Cancelled
+        submit: Save task
+        times_hint: Leave both times empty for an all-day task.
+        updated: Task updated.
+      todo:
+        back_to_item: Back to todo
+        created: Todo created.
+        delete: Delete todo
+        delete_confirm: Delete todo
+        delete_title: Delete this todo?
+        delete_warning: "“%{title}” will be deleted for good."
+        deleted: Todo deleted.
+        edit: Edit todo
+        edit_title: 'Edit todo: %{title}'
+        new_title: New todo
+        show_title: 'Todo: %{title}'
+        state_abandoned: Abandoned
+        state_cancelled: Cancelled
+        submit: Save todo
+        updated: Todo updated.
+    nav:
+      agenda: Agenda
+      calendar: Calendar
+      groups:
+        planner: Planner
+      schedule: Schedule
+      todos: Todos
+    periods:
+      next:
+        day: Next day
+        month: Next month
+        week: Next week
+      previous:
+        day: Previous day
+        month: Previous month
+        week: Previous week
+      views:
+        day: Day
+        month: Month
+        week: Week
+      week_of: Week of %{date}
+    positions:
+      labels:
+        bottom: 'Move to bottom: %{title}'
+        down: 'Move down: %{title}'
+        group: Move %{title}
+        top: 'Move to top: %{title}'
+        up: 'Move up: %{title}'
+      update:
+        moved: "“%{title}” moved to position %{position} of %{count}."
+        refused: That move is not possible.
+        unchanged: "“%{title}” is already there."
+    schedules:
+      show:
+        nav: Schedule navigation
+        new: New task
+        title: Schedule
+        title_with_period: 'Schedule: %{period}'
+    states:
+      update:
+        refused: That change is not possible.
+    todos:
+      index:
+        empty: No todos. Add the first one.
+        list: Todo list
+        new: New todo
+        title: Todos

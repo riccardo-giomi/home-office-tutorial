@@ -1,0 +1,6 @@
+<%= form_with model: item, id: "item-form" do |form| %>
+  <%= hidden_field_tag :back, back_param if back_param %>
+  <%= render Core::UI::ErrorSummaryComponent.new(record: item) %>
+  <%= render "fields", form:, item: %>
+  <%= render "extra_fields", form:, item: %>
+<% end %>

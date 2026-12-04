@@ -1,0 +1,430 @@
+---
+en:
+  activemodel:
+    attributes:
+      repeat:
+        count: Number of times
+        frequency: Repeats
+        interval: Interval
+        until_on: Last day
+        weekdays: Days of the week
+    errors:
+      models:
+        repeat:
+          attributes:
+            count:
+              out_of_range: must be a number from 1 to 999
+            frequency:
+              invalid: is not a way to repeat
+              needs_scope: 'can only change for several events: choose This and following events or All events'
+            interval:
+              out_of_range: must be a number from 1 to 99
+            until_on:
+              before_occurrence: must not be before this event. To end the whole series earlier, choose All events
+              before_start: must not be before the first day
+              blank: must be a date
+            weekdays:
+              blank: needs at least one day
+  activerecord:
+    attributes:
+      planner/event:
+        tracks_done: Show a done checkbox
+      planner/item:
+        day: Day
+        end_time: End time
+        notes: Notes
+        priority: Priority
+        start_time: Start time
+        title: Title
+    errors:
+      models:
+        planner/item:
+          attributes:
+            base:
+              stale_series: Someone changed this series while you were editing. Reload the page and try again.
+            day:
+              not_after_previous: must come after %{date}, the last day of the earlier part
+              not_start_day: must be the day it starts
+              taken: is already taken by another event of the series
+            end_time:
+              after_start: must be after the start time
+              same_day: must be on the same day as the start
+        planner/series:
+          attributes:
+            duration_minutes:
+              same_day: must end on the day it starts
+            ends_on:
+              before_start: must not be before the first day
+            from_on:
+              after_end: must not be after the last day
+              before_start: must not be before the first day
+            rrule:
+              invalid: is not a repeat rule this app offers
+            starts_on:
+              too_far_back: must not be more than a year back for an event that tracks done
+  planner:
+    agendas:
+      show:
+        empty:
+          day: No events this day.
+          month: No events this month.
+          week: No events this week.
+        in_calendar: Show in calendar
+        nav: Agenda navigation
+        new: New event
+        title: Agenda
+        title_with_period: 'Agenda: %{period}'
+    calendars:
+      show:
+        done_label: 'Done: %{title}'
+        in_agenda: Show in Agenda
+        missed: Missed events
+        nav: Calendar navigation
+        new: New event
+        title: Calendar
+        title_with_period: 'Calendar: %{period}'
+    completions:
+      update:
+        done: 'Marked done: %{title}'
+        not_done: 'Marked not done: %{title}'
+        refused: That item cannot be ticked.
+    done_todos:
+      destroy:
+        deleted:
+          one: "%{count} done todo moved to the trash."
+          other: "%{count} done todos moved to the trash."
+          zero: No done todos to delete.
+    forgotten_tasks:
+      index:
+        back: Back to schedule
+        empty: Nothing was forgotten.
+        intro: Tasks from earlier days that are still open. Tick them off, give them a new day or abandon them.
+        title: Forgotten tasks
+    hours:
+      all: All hours
+      day: Day hours
+      label: Hours shown
+      rest: Other hours
+    important_events:
+      horizons:
+        1y: 1 year
+        30d: 30 days
+        6m: 6 months
+        7d: 7 days
+      index:
+        empty:
+          1y: Nothing important in the next year.
+          30d: Nothing important in the next 30 days.
+          6m: Nothing important in the next 6 months.
+          7d: Nothing important in the next 7 days.
+        horizon: Horizon
+        minimum: Priority
+        title: Important
+        views: Agenda views
+      minimums:
+        high: Urgent and high
+        urgent: Urgent
+      tab: Important
+    items:
+      back:
+        agenda: Back to agenda
+        calendar: Back to calendar
+        forgotten_tasks: Back to forgotten tasks
+        important_events: Back to important
+        missed_events: Back to missed events
+        schedule: Back to schedule
+        todos: Back to todos
+      priorities:
+        high: High
+        low: Low
+        normal: Normal
+        urgent: Urgent
+      priority_names:
+        high: High priority
+        low: Low priority
+        normal: Normal priority
+        urgent: Urgent priority
+      show:
+        done: Done
+        done_at_html: Done on %{time}
+        links_placeholder: This event repeats. A link belongs to this event only, not to the whole series.
+        notes: Notes
+        priority: Priority
+        state: State
+        when: When
+    kinds:
+      event:
+        abandon: Abandon event
+        abandoned: Event abandoned.
+        back_to_item: Back to event
+        cancel: Cancel event
+        cancelled: Event cancelled.
+        created: Event created.
+        delete: Delete event
+        delete_confirm: Delete event
+        delete_title: Delete this event?
+        delete_warning: "“%{title}” goes to the trash. You can restore it for 30 days."
+        deleted: Event moved to the trash.
+        edit: Edit event
+        edit_title: 'Edit event: %{title}'
+        new_title: New event
+        reopen: Reopen event
+        reopened: Event reopened.
+        show_title: 'Event: %{title}'
+        state_abandoned: Abandoned
+        state_cancelled: Cancelled
+        submit: Save event
+        times_hint: Leave both times empty for an all-day event.
+        updated: Event updated.
+      task:
+        abandon: Abandon task
+        abandoned: Task abandoned.
+        back_to_item: Back to task
+        created: Task created.
+        delete: Delete task
+        delete_confirm: Delete task
+        delete_title: Delete this task?
+        delete_warning: "“%{title}” goes to the trash. You can restore it for 30 days."
+        deleted: Task moved to the trash.
+        edit: Edit task
+        edit_title: 'Edit task: %{title}'
+        new_title: New task
+        reopen: Reopen task
+        reopened: Task reopened.
+        show_title: 'Task: %{title}'
+        state_abandoned: Abandoned
+        state_cancelled: Cancelled
+        submit: Save task
+        times_hint: Leave both times empty for an all-day task.
+        updated: Task updated.
+      todo:
+        back_to_item: Back to todo
+        created: Todo created.
+        delete: Delete todo
+        delete_confirm: Delete todo
+        delete_title: Delete this todo?
+        delete_warning: "“%{title}” goes to the trash. You can restore it for 30 days."
+        deleted: Todo moved to the trash.
+        edit: Edit todo
+        edit_title: 'Edit todo: %{title}'
+        new_title: New todo
+        show_title: 'Todo: %{title}'
+        state_abandoned: Abandoned
+        state_cancelled: Cancelled
+        submit: Save todo
+        updated: Todo updated.
+    link_homes:
+      event: Show in Calendar
+      task: Show in Schedule
+      todo: Show in Todos
+    link_kinds:
+      event:
+        one: Event
+        other: Events
+      task:
+        one: Task
+        other: Tasks
+      todo:
+        one: Todo
+        other: Todos
+    link_status:
+      abandoned: Abandoned
+      cancelled: Cancelled
+      done: Done
+    missed_events:
+      index:
+        back: Back to calendar
+        empty: Nothing was missed.
+        intro: Events you wanted to see done on days that are over. Tick them off, give them a new day or abandon them.
+        title: Missed events
+    nav:
+      agenda: Agenda
+      calendar: Calendar
+      forgotten_tasks: Forgotten tasks
+      forgotten_tasks_badge:
+        one: "%{count} forgotten task"
+        other: "%{count} forgotten tasks"
+      groups:
+        planner: Planner
+      important_events: Important
+      important_events_badge:
+        one: "%{count} important event"
+        other: "%{count} important events"
+      missed_events: Missed events
+      missed_events_badge:
+        one: "%{count} missed event"
+        other: "%{count} missed events"
+      schedule: Schedule
+      subgroups:
+        events: Events
+        tasks: Tasks
+        todos: Todos
+      todos: Todo list
+    paged_agenda_lists:
+      index:
+        pages: Pages
+    periods:
+      next:
+        day: Next day
+        month: Next month
+        week: Next week
+      previous:
+        day: Previous day
+        month: Previous month
+        week: Previous week
+      views:
+        day: Day
+        month: Month
+        week: Week
+      week_of: Week of %{date}
+    positions:
+      labels:
+        bottom: 'Move to bottom: %{title}'
+        down: 'Move down: %{title}'
+        group: Move %{title}
+        top: 'Move to top: %{title}'
+        up: 'Move up: %{title}'
+      update:
+        moved: "“%{title}” moved to position %{position} of %{count}."
+        refused: That move is not possible.
+        unchanged: "“%{title}” is already there."
+    recurrence:
+      summary:
+        every:
+          daily:
+            one: Every day
+            other: Every %{count} days
+          monthly:
+            one: Every month
+            other: Every %{count} months
+          weekly:
+            one: Every week
+            other: Every %{count} weeks
+          yearly:
+            one: Every year
+            other: Every %{count} years
+        nth:
+          "-1": last
+          '1': 1st
+          '2': 2nd
+          '3': 3rd
+          '4': 4th
+        on_date: on %{day} %{month}
+        on_month_day: on day %{day}
+        on_nth_weekday: on the %{nth} %{weekday}
+        on_weekdays: on %{days}
+        times:
+          one: once
+          other: "%{count} times"
+        until: until %{date}
+    repeat:
+      ends:
+        count: After a number of times
+        legend: Ends
+        never: Never
+        until: On a date
+      frequencies:
+        daily: Daily
+        monthly: Monthly
+        never: Does not repeat
+        weekly: Weekly
+        yearly: Yearly
+      interval_hint: Every 2 means every other day, week, month or year.
+      legend: Repeat
+      monthly:
+        day: The same day of the month
+        legend: Monthly on
+        weekday: The same weekday of the month, such as the 2nd Tuesday
+    restorations:
+      update:
+        restored: "“%{title}” restored."
+    schedules:
+      show:
+        forgotten: Forgotten tasks
+        nav: Schedule navigation
+        new: New task
+        title: Schedule
+        title_with_period: 'Schedule: %{period}'
+    series:
+      deleted:
+        all: The series moved to the trash.
+        following: This and the following events were removed.
+        past: This and the earlier events were removed.
+      scope:
+        all: All events
+        following: This and following events
+        hints:
+          delete:
+            all: Every event of the series, before and after this one.
+            following: This event and every later one. Earlier events are not changed.
+            past: This event and every earlier one. Later events are not changed.
+            this: Only this one. The others are not changed.
+          edit:
+            all: 'Every event of the series, including earlier and later ones. The day cannot be changed: to move the start, edit the first event with “This and following events”.'
+            following: This event and every later one, from the day you set. A number of times counts from this one.
+            this: Only this event. The other events and the recurrence rule are not changed.
+        legend: Apply to
+        past: This and past events
+        this: This event
+    states:
+      update:
+        refused: That change is not possible.
+    todos:
+      index:
+        delete_done: Delete all done
+        delete_done_title: Delete all done todos?
+        delete_done_warning:
+          one: "%{count} done todo goes to the trash. You can restore it for 30 days."
+          other: All %{count} done todos go to the trash. You can restore them for 30 days.
+        delete_row: Delete
+        empty: No todos. Add the first one.
+        list: Todo list
+        new: New todo
+        title: Todos
+    trash:
+      counts:
+        event:
+          one: "%{count} event"
+          other: "%{count} events"
+        task:
+          one: "%{count} task"
+          other: "%{count} tasks"
+        todo:
+          one: "%{count} todo"
+          other: "%{count} todos"
+      kinds:
+        event:
+          one: Event
+          other: Events
+        series:
+          one: Series
+          other: Series
+        task:
+          one: Task
+          other: Tasks
+        todo:
+          one: Todo
+          other: Todos
+    trashes:
+      destroy:
+        emptied:
+          one: 'Trash emptied: %{count} item deleted for good.'
+          other: 'Trash emptied: %{count} items deleted for good.'
+          zero: The trash was already empty.
+      show:
+        all: All (%{count})
+        back: Back to the trash places
+        empty: The trash is empty.
+        empty_title: Empty the trash?
+        empty_trash: Empty trash
+        empty_warning:
+          one: "%{count} item in the trash will be deleted for good. This cannot be undone."
+          other: All %{count} items in the trash will be deleted for good. This cannot be undone.
+        list: Trashed items
+        pages: Pages
+        restore: Restore
+        series_title: 'Series: %{title} (%{rule})'
+        tabs: Show
+        tabs_nav: Trash filter
+        title: Trash
+        trashed_on_html: Trashed %{date}

@@ -1,0 +1,325 @@
+---
+it:
+  activerecord:
+    attributes:
+      core/mcp_token:
+        name: Nome
+        read_only: Sola lettura
+      user:
+        date_format: Formato della data
+        day_end_hour: Ultima ora visibile
+        day_start_hour: Prima ora visibile
+        email_address: Indirizzo email
+        first_weekday: Primo giorno della settimana
+        locale: Lingua
+        password: Password
+        password_confirmation: Conferma della password
+        role: Ruolo
+        theme: Tema
+        time_format: Formato dell'ora
+        time_zone: Fuso orario
+    errors:
+      models:
+        core/link:
+          attributes:
+            base:
+              self_link: Non puoi collegare un elemento a sé stesso.
+              unavailable: Entrambi i capi di un collegamento devono essere elementi tuoi e non nel cestino.
+        user:
+          attributes:
+            base:
+              already_deactivated: Questo utente è già disattivato.
+              last_admin_deactivation: L'unico amministratore attivo non può essere disattivato.
+            day_end_hour:
+              before_start: non può essere prima della prima ora visibile
+            role:
+              last_admin: 'non può essere cambiato: è l''ultimo amministratore'
+  admin:
+    deactivations:
+      create:
+        deactivated: "%{email} disattivato."
+        self: Non puoi disattivare te stesso.
+      destroy:
+        not_deactivated: Questo utente non è disattivato.
+        reactivated: "%{email} riattivato."
+    forbidden: Non hai accesso a questa pagina.
+    themes:
+      show:
+        intro: Tutti i componenti nel tema attuale. L'interruttore nell'intestazione cambia l'intera pagina; qui nulla viene salvato o inviato.
+        sample_body: 'Testo normale: nel mezzo del cammin di nostra vita.'
+        sample_muted: 'Testo attenuato: informazioni di supporto.'
+        sample_numbers: 'Numeri tabulari:'
+        sample_page: 'Titolo 2xl: intestazione della pagina'
+        sample_section: 'Titolo xl: titolo di sezione'
+        sample_title: 'Titolo 3xl: titolo della pagina'
+        title: Tema
+        typography: Tipografia
+    users:
+      back: Torna agli utenti
+      create:
+        created: Utente creato.
+      destroy:
+        deleted: "%{email} eliminato definitivamente."
+        not_removable: Disattiva questo utente prima di eliminarlo.
+      edit:
+        title: Modifica utente
+      form:
+        password_hint: Lascia vuoto per mantenere la password attuale. Almeno %{count} caratteri.
+        password_hint_new: Almeno %{count} caratteri.
+        submit: Salva
+      index:
+        actions: Azioni
+        caption: Utenti e relativi ruoli
+        deactivate: Disattiva
+        deactivated: Disattivato
+        delete: Elimina
+        delete_confirm: Elimina utente
+        delete_title: Eliminare definitivamente questo utente?
+        delete_warning: "%{email} e tutti i suoi dati saranno eliminati definitivamente. Non si può annullare."
+        edit: Modifica
+        new: Nuovo utente
+        reactivate: Riattiva
+        title: Utenti
+      new:
+        title: Nuovo utente
+      update:
+        updated: Utente aggiornato.
+  core:
+    app_name: Home Office
+    dashboard:
+      trash:
+        title: Cestino
+        total:
+          one: "%{count} elemento"
+          other: "%{count} elementi"
+    nav:
+      groups:
+        admin: Amministrazione
+      home: Home
+      settings: Impostazioni
+      sign_out: Esci
+      theme: Tema
+      trash: Cestino
+      trash_badge:
+        one: "%{count} elemento nel cestino"
+        other: "%{count} elementi nel cestino"
+      users: Utenti
+    preferences:
+      defaults:
+        date_format: dmy
+        first_weekday: 1
+        time_format: 24h
+    setup:
+      admin:
+        created: Creato l'amministratore %{email}.
+        email_prompt: 'Indirizzo email dell''amministratore: '
+        no_password: Nessuna password indicata. Imposta HOME_OFFICE_ADMIN_PASSWORD oppure esegui il comando in un terminale.
+        password_confirm_prompt: 'Digita di nuovo la password: '
+        password_mismatch: Le due password sono diverse. Non è stato creato nulla.
+        password_prompt: 'Password (almeno 12 caratteri, nascosta): '
+        skipped: Esiste già un amministratore. Nulla è cambiato.
+        title: Amministratore
+      running: 'In corso: %{title}'
+    ui:
+      back_to_top:
+        label: Torna su
+      entry:
+        all_day: Tutto il giorno
+        done: Fatto
+        links:
+          one: "%{count} collegamento"
+          other: "%{count} collegamenti"
+        repeats: Si ripete
+      error_summary:
+        title:
+          one: 1 errore ha impedito il salvataggio
+          other: "%{count} errori hanno impedito il salvataggio"
+      header:
+        menu: Menu
+      links_section:
+        add: Aggiungi collegamento
+        change: Cambia
+        heading: Collegamenti (%{count})
+        in_trash: nel cestino
+        link_to_selected: 'Collega a quello selezionato: %{title}'
+        list: Elementi collegati
+        new_linked: 'Nuovo collegato: %{kind}'
+        none: Ancora nessun collegamento.
+        placeholder_heading: Collegamenti
+        remove: Rimuovi il collegamento a %{title}
+        select: Seleziona questo elemento
+        select_short: Seleziona
+        to_trash: Vai al cestino
+        unselect: Deseleziona questo elemento
+        unselect_short: Deseleziona
+      modal:
+        close: Chiudi
+      month_grid:
+        events:
+          one: 1 evento
+          other: "%{count} eventi"
+        more:
+          one: "+%{count} altro"
+          other: "+%{count} altri"
+      noscript:
+        body: Home Office ha bisogno di JavaScript. Attivalo nelle impostazioni del browser e ricarica la pagina.
+        title: JavaScript è necessario
+      period_nav:
+        today: Oggi
+      selection_bar:
+        clear: Svuota selezione
+        label: Elementi selezionati
+        link_these: Collega questi due
+        selected: 'Selezionati:'
+        unselect: Deseleziona %{title}
+      sidebar:
+        close: Chiudi
+        label: Principale
+      skip_link: Vai al contenuto principale
+      theme_switch:
+        label: Tema scuro
+      time_grid:
+        empty: Nessun evento.
+        more:
+          one: "+1 altro"
+          other: "+%{count} altri"
+        outside:
+          after:
+            one: 1 voce dopo le %{time}
+            other: "%{count} voci dopo le %{time}"
+          before:
+            one: 1 voce prima delle %{time}
+            other: "%{count} voci prima delle %{time}"
+          between:
+            one: 1 voce tra le %{from} e le %{to}
+            other: "%{count} voci tra le %{from} e le %{to}"
+  home:
+    show:
+      cards: Panoramica
+      signed_in_as: Accesso eseguito come %{email}.
+      title: Home Office
+  links:
+    already: Già collegato a %{title}.
+    create:
+      created: Collegato a %{title}.
+    destroy:
+      removed: Collegamento a %{title} rimosso.
+    new:
+      close: Chiudi
+      go: Cerca
+      kinds: Tipo di elemento
+      link: Collega
+      linked: Già collegato
+      more: Mostro i primi %{count}. Restringi la ricerca per vedere gli altri.
+      none: Nessun risultato.
+      results: Elementi che puoi collegare
+      search: Cerca per titolo
+      title_add: Aggiungi un collegamento
+      title_change: Cambia il collegamento
+    update:
+      changed: Collegamento cambiato in %{title}.
+  mcp_tokens:
+    access:
+      read_only: Sola lettura
+      read_write: Lettura e scrittura
+    back: Torna ai token di accesso
+    created:
+      access: 'Accesso: %{access}.'
+      copied: Token copiato negli appunti.
+      copy: Copia
+      copy_failed: Copia non riuscita. Seleziona il token e copialo a mano.
+      done: Fatto
+      example_label: Richiesta di esempio
+      once: Copia subito questo token. Viene mostrato una sola volta e non si può recuperare.
+      title: Token creato
+      token_label: Token "%{name}"
+      use: 'Un agente lo invia come bearer token nell''intestazione Authorization:'
+    destroy:
+      revoked: Token "%{name}" revocato.
+    index:
+      access_line: 'Accesso: %{access}'
+      caption: I tuoi token di accesso
+      created: Creato
+      empty: Non hai ancora token di accesso.
+      intro: Un token di accesso permette a un agente di usare i tuoi piani tramite l'endpoint MCP. Un token di sola lettura può guardare ma non cambiare nulla. Revoca un token appena un agente non ne ha più bisogno.
+      last_used: Ultimo uso
+      never_used: Mai
+      new: Nuovo token
+      revoke: Revoca
+      revoke_confirm: Revoca il token
+      revoke_title: Revocare questo token?
+      revoke_warning: Ogni agente che usa "%{name}" perde subito l'accesso. Non si può annullare.
+      title: Token di accesso
+    new:
+      name_hint: Di' cosa lo userà, per esempio "Assistente del portatile". Fino a 60 caratteri.
+      read_only_hint: L'agente può leggere i tuoi piani ma non può cambiare nulla.
+      submit: Crea il token
+      title: Nuovo token
+  preferences:
+    automatic: Automatico
+    date_formats:
+      dmy: Giorno/mese/anno (31/12/2026)
+      mdy: Mese/giorno/anno (12/31/2026)
+      ymd: Anno-mese-giorno (2026-12-31)
+    edit:
+      date_format_hint: I campi data dentro i moduli usano il formato del tuo browser. La data nel tuo formato è scritta sopra ogni campo.
+      day_hours_hint: Le griglie mostrano la giornata dall'inizio della prima ora alla fine dell'ultima. Ogni ora è indicata da quando inizia.
+      example: 'Esempio, adesso:'
+      groups:
+        day_hours: Ore della giornata
+        localization: Localizzazione
+        theme: Tema
+      intro: Lascia un'impostazione su Automatico per seguire il browser e la lingua.
+      submit: Salva le preferenze
+      title: Preferenze
+      week_starts: 'Primo giorno della settimana: %{day}.'
+    locales:
+      en: English
+      it: Italiano
+    themes:
+      dark: Scuro
+      light: Chiaro
+    time_formats:
+      12h: Orologio a 12 ore (1:30 PM)
+      24h: Orologio a 24 ore (13:30)
+    update:
+      updated: Preferenze salvate.
+  selections:
+    create:
+      full: Hai già selezionato due elementi. Deselezionane uno prima.
+      selected: 'Selezionato: %{title}.'
+    destroy:
+      unselected: Selezione aggiornata.
+  sessions:
+    invalid: Prova un altro indirizzo email o un'altra password.
+    new:
+      email_address: Indirizzo email
+      password: Password
+      submit: Accedi
+      title: Accedi
+    rate_limited: Troppi tentativi. Riprova più tardi.
+  settings:
+    back: Torna alle impostazioni
+    show:
+      intro: Scegli cosa configurare.
+      list: Impostazioni
+      preferences:
+        caption: Lingua, date, fuso orario e tema.
+        title: Preferenze
+      title: Impostazioni
+      tokens:
+        caption: Permetti a un agente di usare i tuoi piani.
+        count:
+          one: "%{count} token"
+          other: "%{count} token"
+        title: Token di accesso
+  trashes:
+    show:
+      caption: 'Nel cestino:'
+      intro: Quello che hai eliminato resta qui per 30 giorni. Apri un'area per ripristinare o svuotare.
+      list: Cestino per modulo
+      title: Cestino
+  users:
+    roles:
+      admin: Amministratore
+      user: Utente

@@ -1,0 +1,25 @@
+---
+en:
+  core:
+    app_name: Home Office
+    ui:
+      error_summary:
+        title:
+          one: 1 error prevented saving
+          other: "%{count} errors prevented saving"
+      header:
+        menu: Menu
+      modal:
+        close: Close
+      noscript:
+        body: Home Office needs JavaScript. Turn it on in your browser settings and reload the page.
+        title: JavaScript is required
+      sidebar:
+        close: Close
+        label: Main
+      skip_link: Skip to main content
+      theme_switch:
+        label: Dark theme
+  home:
+    show:
+      title: Home Office

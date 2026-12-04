@@ -1,0 +1,178 @@
+---
+it:
+  activerecord:
+    attributes:
+      planner/event:
+        tracks_done: Mostra una casella "fatto"
+      planner/item:
+        day: Giorno
+        end_time: Ora di fine
+        notes: Note
+        priority: Priorità
+        start_time: Ora di inizio
+        title: Titolo
+    errors:
+      models:
+        planner/item:
+          attributes:
+            day:
+              not_start_day: deve essere il giorno in cui inizia
+            end_time:
+              after_start: deve essere dopo l'ora di inizio
+              same_day: deve essere nello stesso giorno dell'inizio
+  planner:
+    agendas:
+      show:
+        empty:
+          day: Nessun evento oggi.
+          month: Nessun evento questo mese.
+          week: Nessun evento questa settimana.
+        in_calendar: Mostra nel calendario
+        nav: Navigazione dell'agenda
+        new: Nuovo evento
+        title: Agenda
+        title_with_period: 'Agenda: %{period}'
+    calendars:
+      show:
+        done_label: 'Fatto: %{title}'
+        in_agenda: Mostra in Agenda
+        nav: Navigazione del calendario
+        new: Nuovo evento
+        title: Calendario
+        title_with_period: 'Calendario: %{period}'
+    completions:
+      update:
+        done: 'Segnato come fatto: %{title}'
+        not_done: 'Segnato come non fatto: %{title}'
+        refused: Questo elemento non può essere spuntato.
+    items:
+      back:
+        agenda: Torna all'agenda
+        calendar: Torna al calendario
+        schedule: Torna al programma
+        todos: Torna a Da fare
+      priorities:
+        high: Alta
+        low: Bassa
+        normal: Normale
+        urgent: Urgente
+      priority_names:
+        high: Priorità alta
+        low: Priorità bassa
+        normal: Priorità normale
+        urgent: Priorità urgente
+      show:
+        done: Fatto
+        done_at_html: Fatto il %{time}
+        notes: Note
+        priority: Priorità
+        state: Stato
+        when: Quando
+    kinds:
+      event:
+        abandon: Abbandona evento
+        abandoned: Evento abbandonato.
+        back_to_item: Torna all'evento
+        cancel: Annulla evento
+        cancelled: Evento annullato.
+        created: Evento creato.
+        delete: Elimina evento
+        delete_confirm: Elimina evento
+        delete_title: Eliminare questo evento?
+        delete_warning: "«%{title}» verrà eliminato definitivamente."
+        deleted: Evento eliminato.
+        edit: Modifica evento
+        edit_title: 'Modifica evento: %{title}'
+        new_title: Nuovo evento
+        reopen: Riapri evento
+        reopened: Evento riaperto.
+        show_title: 'Evento: %{title}'
+        state_abandoned: Abbandonato
+        state_cancelled: Annullato
+        submit: Salva evento
+        times_hint: Lascia vuote entrambe le ore per un evento di tutto il giorno.
+        updated: Evento aggiornato.
+      task:
+        abandon: Abbandona attività
+        abandoned: Attività abbandonata.
+        back_to_item: Torna all'attività
+        created: Attività creata.
+        delete: Elimina attività
+        delete_confirm: Elimina attività
+        delete_title: Eliminare questa attività?
+        delete_warning: "«%{title}» sarà eliminata definitivamente."
+        deleted: Attività eliminata.
+        edit: Modifica attività
+        edit_title: 'Modifica attività: %{title}'
+        new_title: Nuova attività
+        reopen: Riapri attività
+        reopened: Attività riaperta.
+        show_title: 'Attività: %{title}'
+        state_abandoned: Abbandonata
+        state_cancelled: Annullata
+        submit: Salva attività
+        times_hint: Lascia vuote entrambe le ore per un'attività di tutto il giorno.
+        updated: Attività aggiornata.
+      todo:
+        back_to_item: Torna al da fare
+        created: Da fare creato.
+        delete: Elimina da fare
+        delete_confirm: Elimina da fare
+        delete_title: Eliminare questo da fare?
+        delete_warning: "«%{title}» sarà eliminato definitivamente."
+        deleted: Da fare eliminato.
+        edit: Modifica da fare
+        edit_title: 'Modifica da fare: %{title}'
+        new_title: Nuovo da fare
+        show_title: 'Da fare: %{title}'
+        state_abandoned: Abbandonato
+        state_cancelled: Annullato
+        submit: Salva da fare
+        updated: Da fare aggiornato.
+    nav:
+      agenda: Agenda
+      calendar: Calendario
+      groups:
+        planner: Planner
+      schedule: Programma
+      todos: Da fare
+    periods:
+      next:
+        day: Giorno successivo
+        month: Mese successivo
+        week: Settimana successiva
+      previous:
+        day: Giorno precedente
+        month: Mese precedente
+        week: Settimana precedente
+      views:
+        day: Giorno
+        month: Mese
+        week: Settimana
+      week_of: Settimana del %{date}
+    positions:
+      labels:
+        bottom: 'Sposta in fondo: %{title}'
+        down: 'Sposta giù: %{title}'
+        group: Sposta %{title}
+        top: 'Sposta in cima: %{title}'
+        up: 'Sposta su: %{title}'
+      update:
+        moved: "«%{title}» spostato in posizione %{position} di %{count}."
+        refused: Questo spostamento non è possibile.
+        unchanged: "«%{title}» è già al suo posto."
+    schedules:
+      show:
+        nav: Navigazione del programma
+        new: Nuova attività
+        title: Programma
+        title_with_period: 'Programma: %{period}'
+    states:
+      update:
+        refused: Questa modifica non è possibile.
+    todos:
+      index:
+        empty: La lista è vuota. Aggiungi il primo.
+        list: Da fare
+        new: Nuovo da fare
+        title: Da fare

@@ -1,0 +1,430 @@
+---
+it:
+  activemodel:
+    attributes:
+      repeat:
+        count: Numero di volte
+        frequency: Si ripete
+        interval: Intervallo
+        until_on: Ultimo giorno
+        weekdays: Giorni della settimana
+    errors:
+      models:
+        repeat:
+          attributes:
+            count:
+              out_of_range: deve essere un numero da 1 a 999
+            frequency:
+              invalid: non è un modo di ripetere
+              needs_scope: 'si può cambiare solo per più eventi: scegli Questo e i successivi o Tutti gli eventi'
+            interval:
+              out_of_range: deve essere un numero da 1 a 99
+            until_on:
+              before_occurrence: non può essere prima di questo evento. Per chiudere prima l'intera serie, scegli Tutti gli eventi
+              before_start: non può essere prima del primo giorno
+              blank: deve essere una data
+            weekdays:
+              blank: richiede almeno un giorno
+  activerecord:
+    attributes:
+      planner/event:
+        tracks_done: Mostra una casella "fatto"
+      planner/item:
+        day: Giorno
+        end_time: Ora di fine
+        notes: Note
+        priority: Priorità
+        start_time: Ora di inizio
+        title: Titolo
+    errors:
+      models:
+        planner/item:
+          attributes:
+            base:
+              stale_series: Qualcuno ha modificato questa serie mentre la modificavi. Ricarica la pagina e riprova.
+            day:
+              not_after_previous: deve essere dopo il %{date}, l'ultimo giorno della parte precedente
+              not_start_day: deve essere il giorno in cui inizia
+              taken: è già occupato da un altro evento della serie
+            end_time:
+              after_start: deve essere dopo l'ora di inizio
+              same_day: deve essere nello stesso giorno dell'inizio
+        planner/series:
+          attributes:
+            duration_minutes:
+              same_day: deve finire nello stesso giorno in cui inizia
+            ends_on:
+              before_start: non può essere prima del primo giorno
+            from_on:
+              after_end: non può essere dopo l'ultimo giorno
+              before_start: non può essere prima del primo giorno
+            rrule:
+              invalid: non è una regola di ripetizione prevista
+            starts_on:
+              too_far_back: non può essere più di un anno fa per un evento con la casella «fatto»
+  planner:
+    agendas:
+      show:
+        empty:
+          day: Nessun evento oggi.
+          month: Nessun evento questo mese.
+          week: Nessun evento questa settimana.
+        in_calendar: Mostra nel calendario
+        nav: Navigazione dell'agenda
+        new: Nuovo evento
+        title: Agenda
+        title_with_period: 'Agenda: %{period}'
+    calendars:
+      show:
+        done_label: 'Fatto: %{title}'
+        in_agenda: Mostra in Agenda
+        missed: Eventi mancati
+        nav: Navigazione del calendario
+        new: Nuovo evento
+        title: Calendario
+        title_with_period: 'Calendario: %{period}'
+    completions:
+      update:
+        done: 'Segnato come fatto: %{title}'
+        not_done: 'Segnato come non fatto: %{title}'
+        refused: Questo elemento non può essere spuntato.
+    done_todos:
+      destroy:
+        deleted:
+          one: "%{count} da fare completato spostato nel cestino."
+          other: "%{count} da fare completati spostati nel cestino."
+          zero: Nessun da fare completato da eliminare.
+    forgotten_tasks:
+      index:
+        back: Torna al programma
+        empty: Nessuna attività dimenticata.
+        intro: Attività di giorni passati ancora da fare. Spuntale, dai loro un nuovo giorno o abbandonale.
+        title: Attività dimenticate
+    hours:
+      all: Tutte le ore
+      day: Ore della giornata
+      label: Ore mostrate
+      rest: Altre ore
+    important_events:
+      horizons:
+        1y: 1 anno
+        30d: 30 giorni
+        6m: 6 mesi
+        7d: 7 giorni
+      index:
+        empty:
+          1y: Niente di importante nel prossimo anno.
+          30d: Niente di importante nei prossimi 30 giorni.
+          6m: Niente di importante nei prossimi 6 mesi.
+          7d: Niente di importante nei prossimi 7 giorni.
+        horizon: Orizzonte
+        minimum: Priorità
+        title: Importanti
+        views: Viste dell'agenda
+      minimums:
+        high: Urgenti e alti
+        urgent: Urgenti
+      tab: Importanti
+    items:
+      back:
+        agenda: Torna all'agenda
+        calendar: Torna al calendario
+        forgotten_tasks: Torna alle attività dimenticate
+        important_events: Torna agli importanti
+        missed_events: Torna agli eventi mancati
+        schedule: Torna al programma
+        todos: Torna a Da fare
+      priorities:
+        high: Alta
+        low: Bassa
+        normal: Normale
+        urgent: Urgente
+      priority_names:
+        high: Priorità alta
+        low: Priorità bassa
+        normal: Priorità normale
+        urgent: Priorità urgente
+      show:
+        done: Fatto
+        done_at_html: Fatto il %{time}
+        links_placeholder: Questo evento si ripete. Un collegamento appartiene solo a questo evento, non a tutta la serie.
+        notes: Note
+        priority: Priorità
+        state: Stato
+        when: Quando
+    kinds:
+      event:
+        abandon: Abbandona evento
+        abandoned: Evento abbandonato.
+        back_to_item: Torna all'evento
+        cancel: Annulla evento
+        cancelled: Evento annullato.
+        created: Evento creato.
+        delete: Elimina evento
+        delete_confirm: Elimina evento
+        delete_title: Eliminare questo evento?
+        delete_warning: "«%{title}» andrà nel cestino. Puoi ripristinarlo per 30 giorni."
+        deleted: Evento spostato nel cestino.
+        edit: Modifica evento
+        edit_title: 'Modifica evento: %{title}'
+        new_title: Nuovo evento
+        reopen: Riapri evento
+        reopened: Evento riaperto.
+        show_title: 'Evento: %{title}'
+        state_abandoned: Abbandonato
+        state_cancelled: Annullato
+        submit: Salva evento
+        times_hint: Lascia vuote entrambe le ore per un evento di tutto il giorno.
+        updated: Evento aggiornato.
+      task:
+        abandon: Abbandona attività
+        abandoned: Attività abbandonata.
+        back_to_item: Torna all'attività
+        created: Attività creata.
+        delete: Elimina attività
+        delete_confirm: Elimina attività
+        delete_title: Eliminare questa attività?
+        delete_warning: "«%{title}» andrà nel cestino. Puoi ripristinarla per 30 giorni."
+        deleted: Attività spostata nel cestino.
+        edit: Modifica attività
+        edit_title: 'Modifica attività: %{title}'
+        new_title: Nuova attività
+        reopen: Riapri attività
+        reopened: Attività riaperta.
+        show_title: 'Attività: %{title}'
+        state_abandoned: Abbandonata
+        state_cancelled: Annullata
+        submit: Salva attività
+        times_hint: Lascia vuote entrambe le ore per un'attività di tutto il giorno.
+        updated: Attività aggiornata.
+      todo:
+        back_to_item: Torna al da fare
+        created: Da fare creato.
+        delete: Elimina da fare
+        delete_confirm: Elimina da fare
+        delete_title: Eliminare questo da fare?
+        delete_warning: "«%{title}» andrà nel cestino. Puoi ripristinarlo per 30 giorni."
+        deleted: Da fare spostato nel cestino.
+        edit: Modifica da fare
+        edit_title: 'Modifica da fare: %{title}'
+        new_title: Nuovo da fare
+        show_title: 'Da fare: %{title}'
+        state_abandoned: Abbandonato
+        state_cancelled: Annullato
+        submit: Salva da fare
+        updated: Da fare aggiornato.
+    link_homes:
+      event: Mostra nel Calendario
+      task: Mostra nel Programma
+      todo: Mostra nell'elenco Da fare
+    link_kinds:
+      event:
+        one: Evento
+        other: Eventi
+      task:
+        one: Attività
+        other: Attività
+      todo:
+        one: Da fare
+        other: Da fare
+    link_status:
+      abandoned: Abbandonato
+      cancelled: Annullato
+      done: Fatto
+    missed_events:
+      index:
+        back: Torna al calendario
+        empty: Nessun evento mancato.
+        intro: Eventi che volevi vedere fatti in giorni ormai passati. Spuntali, dai loro un nuovo giorno o abbandonali.
+        title: Eventi mancati
+    nav:
+      agenda: Agenda
+      calendar: Calendario
+      forgotten_tasks: Attività dimenticate
+      forgotten_tasks_badge:
+        one: "%{count} attività dimenticata"
+        other: "%{count} attività dimenticate"
+      groups:
+        planner: Planner
+      important_events: Importanti
+      important_events_badge:
+        one: "%{count} evento importante"
+        other: "%{count} eventi importanti"
+      missed_events: Eventi mancati
+      missed_events_badge:
+        one: "%{count} evento mancato"
+        other: "%{count} eventi mancati"
+      schedule: Programma
+      subgroups:
+        events: Eventi
+        tasks: Attività
+        todos: Da fare
+      todos: Lista
+    paged_agenda_lists:
+      index:
+        pages: Pagine
+    periods:
+      next:
+        day: Giorno successivo
+        month: Mese successivo
+        week: Settimana successiva
+      previous:
+        day: Giorno precedente
+        month: Mese precedente
+        week: Settimana precedente
+      views:
+        day: Giorno
+        month: Mese
+        week: Settimana
+      week_of: Settimana del %{date}
+    positions:
+      labels:
+        bottom: 'Sposta in fondo: %{title}'
+        down: 'Sposta giù: %{title}'
+        group: Sposta %{title}
+        top: 'Sposta in cima: %{title}'
+        up: 'Sposta su: %{title}'
+      update:
+        moved: "«%{title}» spostato in posizione %{position} di %{count}."
+        refused: Questo spostamento non è possibile.
+        unchanged: "«%{title}» è già al suo posto."
+    recurrence:
+      summary:
+        every:
+          daily:
+            one: Ogni giorno
+            other: Ogni %{count} giorni
+          monthly:
+            one: Ogni mese
+            other: Ogni %{count} mesi
+          weekly:
+            one: Ogni settimana
+            other: Ogni %{count} settimane
+          yearly:
+            one: Ogni anno
+            other: Ogni %{count} anni
+        nth:
+          "-1": ultimo
+          '1': primo
+          '2': secondo
+          '3': terzo
+          '4': quarto
+        on_date: il %{day} %{month}
+        on_month_day: il giorno %{day}
+        on_nth_weekday: il %{nth} %{weekday}
+        on_weekdays: il %{days}
+        times:
+          one: una volta
+          other: "%{count} volte"
+        until: fino al %{date}
+    repeat:
+      ends:
+        count: Dopo un certo numero di volte
+        legend: Fine
+        never: Mai
+        until: In una data
+      frequencies:
+        daily: Ogni giorno
+        monthly: Ogni mese
+        never: Non si ripete
+        weekly: Ogni settimana
+        yearly: Ogni anno
+      interval_hint: Ogni 2 vuol dire un giorno, una settimana, un mese o un anno sì e uno no.
+      legend: Ripetizione
+      monthly:
+        day: Lo stesso giorno del mese
+        legend: Ogni mese
+        weekday: Lo stesso giorno della settimana del mese, come il 2º martedì
+    restorations:
+      update:
+        restored: "«%{title}» ripristinato."
+    schedules:
+      show:
+        forgotten: Attività dimenticate
+        nav: Navigazione del programma
+        new: Nuova attività
+        title: Programma
+        title_with_period: 'Programma: %{period}'
+    series:
+      deleted:
+        all: La serie è stata spostata nel cestino.
+        following: Questo evento e i successivi sono stati rimossi.
+        past: Questo evento e i precedenti sono stati rimossi.
+      scope:
+        all: Tutti gli eventi
+        following: Questo e i successivi
+        hints:
+          delete:
+            all: Ogni evento della serie, prima e dopo questo.
+            following: Questo e tutti i successivi. Quelli prima restano.
+            past: Questo e tutti i precedenti. Quelli dopo restano.
+            this: Solo questo. Gli altri restano.
+          edit:
+            all: 'Ogni evento della serie, precedenti e successivi, anche quelli passati. Il giorno non cambia: per spostare l''inizio, modifica il primo evento con «Questo e i successivi».'
+            following: Questo e tutti i successivi, dal giorno che indichi. Un numero di volte conta da questo.
+            this: Solo questo. Gli altri e la regola di ripetizione restano.
+        legend: Applica a
+        past: Questo e i precedenti
+        this: Questo evento
+    states:
+      update:
+        refused: Questa modifica non è possibile.
+    todos:
+      index:
+        delete_done: Elimina i completati
+        delete_done_title: Eliminare tutti i da fare completati?
+        delete_done_warning:
+          one: "%{count} da fare completato andrà nel cestino. Puoi ripristinarlo per 30 giorni."
+          other: Tutti i %{count} da fare completati andranno nel cestino. Puoi ripristinarli per 30 giorni.
+        delete_row: Elimina
+        empty: La lista è vuota. Aggiungi il primo.
+        list: Da fare
+        new: Nuovo da fare
+        title: Da fare
+    trash:
+      counts:
+        event:
+          one: "%{count} evento"
+          other: "%{count} eventi"
+        task:
+          one: "%{count} attività"
+          other: "%{count} attività"
+        todo:
+          one: "%{count} da fare"
+          other: "%{count} da fare"
+      kinds:
+        event:
+          one: Evento
+          other: Eventi
+        series:
+          one: Serie
+          other: Serie
+        task:
+          one: Attività
+          other: Attività
+        todo:
+          one: Da fare
+          other: Da fare
+    trashes:
+      destroy:
+        emptied:
+          one: 'Cestino svuotato: %{count} elemento eliminato definitivamente.'
+          other: 'Cestino svuotato: %{count} elementi eliminati definitivamente.'
+          zero: Il cestino era già vuoto.
+      show:
+        all: Tutti (%{count})
+        back: Torna alle aree del cestino
+        empty: Il cestino è vuoto.
+        empty_title: Svuotare il cestino?
+        empty_trash: Svuota il cestino
+        empty_warning:
+          one: "%{count} elemento nel cestino verrà eliminato definitivamente. Non si può annullare."
+          other: Tutti i %{count} elementi nel cestino verranno eliminati definitivamente. Non si può annullare.
+        list: Elementi nel cestino
+        pages: Pagine
+        restore: Ripristina
+        series_title: 'Serie: %{title} (%{rule})'
+        tabs: Mostra
+        tabs_nav: Filtro del cestino
+        title: Cestino
+        trashed_on_html: Nel cestino dal %{date}

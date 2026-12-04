@@ -1,0 +1,9 @@
+- `app/controllers/concerns/planner/event_pages.rb`
+- `app/helpers/planner/events_helper.rb`
+- `app/models/planner/event_dialog.rb`
+- `app/views/planner/events/_form.html.erb`
+- `app/views/planner/events/_show_content.html.erb`
+- `app/views/planner/events/edit.html.erb`
+- `app/views/planner/events/new.html.erb`
+- `app/views/planner/events/show.html.erb`
+- `test/system/planner/event_dialog_test.rb`

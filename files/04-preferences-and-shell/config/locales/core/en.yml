@@ -1,0 +1,139 @@
+---
+en:
+  activerecord:
+    attributes:
+      user:
+        date_format: Date format
+        email_address: Email address
+        first_weekday: First day of the week
+        locale: Language
+        password: Password
+        password_confirmation: Password confirmation
+        role: Role
+        theme: Theme
+        time_format: Time format
+        time_zone: Time zone
+    errors:
+      models:
+        user:
+          attributes:
+            role:
+              last_admin: 'cannot be changed: this is the last administrator'
+  admin:
+    forbidden: You do not have access to that page.
+    themes:
+      show:
+        intro: Every component in the current theme. The switch in the header changes the whole page; nothing here is saved or submitted.
+        sample_body: 'Body text: the quick brown fox jumps over the lazy dog.'
+        sample_muted: 'Muted text: supporting information.'
+        sample_numbers: 'Tabular numerals:'
+        sample_page: 'Heading 2xl: page heading'
+        sample_section: 'Heading xl: section title'
+        sample_title: 'Heading 3xl: page title'
+        title: Theme
+        typography: Typography
+    users:
+      back: Back to users
+      create:
+        created: User created.
+      edit:
+        title: Edit user
+      form:
+        password_hint: Leave blank to keep the current password. At least %{count} characters.
+        password_hint_new: At least %{count} characters.
+        submit: Save
+      index:
+        actions: Actions
+        caption: Users and their roles
+        edit: Edit
+        new: New user
+        title: Users
+      new:
+        title: New user
+      update:
+        updated: User updated.
+  core:
+    app_name: Home Office
+    nav:
+      groups:
+        admin: Admin
+      home: Home
+      preferences: Preferences
+      sign_out: Sign out
+      theme: Theme
+      users: Users
+    preferences:
+      defaults:
+        date_format: mdy
+        first_weekday: 0
+        time_format: 12h
+    setup:
+      admin:
+        created: Created the administrator %{email}.
+        email_prompt: 'Email address of the administrator: '
+        no_password: No password given. Set HOME_OFFICE_ADMIN_PASSWORD or run this task in a terminal.
+        password_confirm_prompt: 'Type the password again: '
+        password_mismatch: The two passwords differ. Nothing was created.
+        password_prompt: 'Password (at least 12 characters, hidden): '
+        skipped: An administrator exists already. Nothing changed.
+        title: Administrator
+      running: 'Running: %{title}'
+    ui:
+      error_summary:
+        title:
+          one: 1 error prevented saving
+          other: "%{count} errors prevented saving"
+      header:
+        menu: Menu
+      modal:
+        close: Close
+      noscript:
+        body: Home Office needs JavaScript. Turn it on in your browser settings and reload the page.
+        title: JavaScript is required
+      sidebar:
+        close: Close
+        label: Main
+      skip_link: Skip to main content
+      theme_switch:
+        label: Dark theme
+  home:
+    show:
+      signed_in_as: Signed in as %{email}.
+      title: Home Office
+  preferences:
+    automatic: Automatic
+    back: Back to home
+    date_formats:
+      dmy: Day/month/year (31/12/2026)
+      mdy: Month/day/year (12/31/2026)
+      ymd: Year-month-day (2026-12-31)
+    edit:
+      date_format_hint: Date fields inside forms use your browser's own format. The date in your format is written above each field.
+      example: 'Example, now:'
+      intro: Leave a setting on Automatic to follow your browser and language.
+      submit: Save preferences
+      title: Preferences
+      week_starts: Weeks start on %{day}.
+    locales:
+      en: English
+      it: Italiano
+    themes:
+      dark: Dark
+      light: Light
+    time_formats:
+      12h: 12-hour clock (1:30 PM)
+      24h: 24-hour clock (13:30)
+    update:
+      updated: Preferences saved.
+  sessions:
+    invalid: Try another email address or password.
+    new:
+      email_address: Email address
+      password: Password
+      submit: Sign in
+      title: Sign in
+    rate_limited: Too many attempts. Try again later.
+  users:
+    roles:
+      admin: Administrator
+      user: User

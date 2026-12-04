@@ -1,0 +1,24 @@
+ENV["RAILS_ENV"] ||= "test"
+require_relative "../config/environment"
+require "rails/test_help"
+require_relative "test_helpers/session_test_helper"
+
+Dir[Rails.root.join("test/support/**/*.rb")].each { |file| require file }
+
+TEST_PASSWORD = "correct horse battery".freeze
+
+module ActiveSupport
+  class TestCase
+    # Run tests in parallel with specified workers
+    parallelize(workers: :number_of_processors)
+
+    # Setup all fixtures in test/fixtures/*.yml for all tests in alphabetical order.
+    # Fixtures are the test data. A fixture row with an ordering column gets an explicit unique value.
+    fixtures :all
+
+    # The rate limiter needs a real cache store, which must not keep counts between tests
+    setup { Rails.cache.clear }
+
+    # Add more helper methods to be used by all tests here...
+  end
+end

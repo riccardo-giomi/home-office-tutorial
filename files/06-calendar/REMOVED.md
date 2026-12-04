@@ -1,0 +1,1 @@
+- `app/views/planner/events/index.html.erb`

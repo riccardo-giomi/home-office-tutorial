@@ -1,9 +1,12 @@
 # Home Office: how I did it
 
+[![License: MIT](https://img.shields.io/github/license/riccardo-giomi/home-office-tutorial)](LICENSE)
+[![Latest tag](https://img.shields.io/github/v/tag/riccardo-giomi/home-office-tutorial)](https://github.com/riccardo-giomi/home-office-tutorial/tags)
+
 > [!NOTE]
 > This tutorial's text is still in the draft stage. The code examples, reference files and the instructions strictly related to code have been tried and tested, except for deployment: Kamal was tried with a local server that also acts as the registry (the setup I currently use). The Docker Compose installation was tested locally.
 
-This is a tutorial written after the development of an existing application, [Home Office](https://github.com/riccardo-giomi/home-office), and describes how to build it again from scratch, one step at a time.
+This is a tutorial written after the development of an existing application, [Home Office](https://github.com/riccardo-giomi/home-office/tree/v0.1.2), and describes how to build it again from scratch, one step at a time.
 
 The application itself is a personal planner with a calendar, tasks, todos, a trash, links between items, repeating events, a dashboard and an MCP server so an AI assistant can read and edit it.
 
@@ -60,3 +63,7 @@ Read [Before you start](before-you-start.md) first. It lists what to install and
 | 16 | [Preparing for production](chapters/16-preparing-for-production.md)   | Catch-up job, backups, proxy, error pages, manifest  |
 | 17 | [Deployment](chapters/17-deployment.md)                               | Production mode, Docker Compose, Kamal               |
 | 18 | [Publishing the repository](chapters/18-publishing-the-repository.md) | License, README, GitHub, CI                          |
+
+## License
+
+MIT. See `LICENSE`. Third-party files in `files/` keep their own licenses: daisyUI (MIT) and the Inter font (SIL Open Font License, in `files/02-look-and-components/app/assets/fonts/Inter-LICENSE.txt`).
